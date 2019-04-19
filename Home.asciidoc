@@ -1,0 +1,3 @@
+Welcome to the Phantom_Graph wiki!
+In order to be able to measure, document and maintain security assurance of entreprise thanks to MISP. 
+I had conceptualise an attack graph to make an architecture system and revealed his flaws by exposing his defense and flaws.
